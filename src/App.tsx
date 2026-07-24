@@ -1,8 +1,8 @@
 
 import './App.css'
-import ChallengeList from './components/ChallengeList';
 import Home from './pages/Home'
 import {BrowserRouter as Router,Routes, Route} from 'react-router-dom';
+import ChallengePage from './pages/ChallengePage';
 import Layout from './pages/Layout';
 
 function App() {
@@ -12,7 +12,7 @@ function App() {
       <Routes>
         <Route element={<Layout />}>
           <Route path="/" element={<Home />} />
-          <Route path="/challenges" element ={<ChallengeList />} />
+          <Route path="/challenges" element ={<ChallengePage />} />
         
         </Route>
       </Routes>
